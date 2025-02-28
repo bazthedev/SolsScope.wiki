@@ -1,5 +1,4 @@
 # Quick Start
-## A very brief guide to setting up the bot.
 1. Download the [latest release](https://github.com/bazthedev/SolsRNGBot/releases/latest)
 2. Install the requirements by running `py -m pip install -r requirements.txt`
 3. Run the main.py file
