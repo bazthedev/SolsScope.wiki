@@ -1,7 +1,8 @@
-# How to install:
+# Downloading the bot code
 1. Download the [latest release](https://github.com/bazthedev/SolsRNGBot/releases/latest)
 2. Install the requirements by running `py -m pip install -r requirements.txt`
 3. Run the main.py file
+# Creating a bot user
 4. Go to the [Discord Developer Portal](https://discord.dev/), click on the applications tab and create a new application.
 5. Give your application a name and then head over to the bot tab. Once here, press the "Reset Token" button and copy the new string of text.
 6. Edit the newly created `settings.json` file and paste your discord bot token in the "TOKEN" key.
@@ -13,6 +14,7 @@
 ![image](https://github.com/user-attachments/assets/86f2c55f-869a-4829-b26c-987ffeadd6f5)
 11. Now select guild install and copy the generated link and paste it into a new browser tab.
 12. Choose the server you want the bot to join and then press add to server.
+# Quickly changing the bot settings
 13. Go back to where the bot code has been downloaded to and run the main.py file again.
 14. Run the set_log_channel command in the channel you want the bot to automatically post in.
 15. Run the set_mention command to get the bot to ping you if the setting is on.
