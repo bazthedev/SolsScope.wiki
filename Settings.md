@@ -1,4 +1,4 @@
-Last updated for version 1.1.2
+Last updated for version 1.1.1
 # TOKEN
 This setting contains the token for your bot. If this is empty, the bot will not run. For help getting your bot TOKEN, please read [installing the bot](https://github.com/bazthedev/SolsRNGBot/wiki/Installing-the-bot)
 # __version__
