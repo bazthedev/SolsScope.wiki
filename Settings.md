@@ -1,0 +1,33 @@
+Last updated for version 1.1.2
+# TOKEN
+This setting contains the token for your bot. If this is empty, the bot will not run. For help getting your bot TOKEN, please read [installing the bot](https://github.com/bazthedev/SolsRNGBot/wiki/Installing-the-bot)
+# __version__
+This contains the current version of the bot. This changes when you update to match the version, and you are warned when this is greater than the version of the actual script.
+# log_channel_id
+The ID for the channel that the bot posts logs in. You can use the `set_log_channel` command in a channel to update the channel that the bot sends messages to.
+# skip_dl
+If this is true, then the latest aura colour data will not be downloaded, meaning that if a new version of Sol's RNG is released, you will not detect any new or updated auras.
+# mention
+You can toggle this if you do or do not want the bot to ping you on an aura or merchant detection
+# mention_id
+The ID for the user to mention (likely you). To change this, use the `set_mention` command. It is recommended you do this when you first install the bot.
+# minimum_roll
+The minimum rarity of an aura for it to be sent to the log channel. Anything below this value will be discarded and not sent.
+# minimum_ping
+The minimum rarity of an aura for you to be pinged when a message is sent to the log channel. Anything below this value will be sent as a regular message.
+# cd
+Current working directory of the program. This is currently not used within the main bot.
+# reset_aura
+When an aura is detected, the reset aura will be equipped to prevent it from accidentally being overwritten. If this is left blank, then the new aura will remain equipped. This setting will automatically be made blank if you are using Auto Craft mode.
+# merchant_detection
+Toggles whether or not you want to detect the spawning of merchants. This must be false if you are using Auto Craft mode.
+# ping_mari
+If a Mari is detected, you will be pinged.
+# ping_jester
+If a Jester is detected, you will be pinged.
+# auto_purchase_items
+Contains the items that you automatically want to purchase from a merchant. This will continue to receive changes until automatic item purchasing is implemented and working.
+# auto_craft_mode
+If this is true, the bot will activate Auto Craft mode. This will only activate if merchant_detection is false. The bot will not start the automatic kick prevention if this is on due to it already clicking the screen, and merchant detection is not allowed to run during this mode.
+# auto_craft_item
+The item that you wish to craft during Auto Craft mode. Only one item may be true and the others must be false. More items will be added when Sol's RNG add more potions that are worth auto crafting.
