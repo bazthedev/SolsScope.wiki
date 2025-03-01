@@ -1,4 +1,4 @@
-Last updated for version 1.1.1
+Last updated for version 1.1.2
 # TOKEN
 This setting contains the token for your bot. If this is empty, the bot will not run. For help getting your bot TOKEN, please read [installing the bot](https://github.com/bazthedev/SolsRNGBot/wiki/Installing-the-bot)
 # __version__
@@ -31,3 +31,21 @@ Contains the items that you automatically want to purchase from a merchant. This
 If this is true, the bot will activate Auto Craft mode. This will only activate if merchant_detection is false. The bot will not start the automatic kick prevention if this is on due to it already clicking the screen, and merchant detection is not allowed to run during this mode.
 # auto_craft_item
 The item that you wish to craft during Auto Craft mode. Only one item may be true and the others must be false. More items will be added when Sol's RNG add more potions that are worth auto crafting.
+# skip_auto_mode_warning
+Toggles the warning that shows at the start if Auto Craft mode is on.
+# glitch_detector
+Set this to true to enable Glitch Biome detection and notification.
+# ping_on_glitch
+Will ping you if the biome is detected.
+# pop_in_glitch
+If you want to use items when inside a Glitch biome.
+# auto_use_items_in_glitch
+Items that you want to use and the amount when inside a Glitch biome.
+# dreamspace_detector
+Set this to true to enable Dreamspace Biome detection and notification.
+# ping_on_dreamspace
+Will ping you if the biome is detected.
+# pop_in_dreamspace
+If you want to use items when inside a Dreamspace biome.
+# auto_use_items_in_dreamspace
+Items that you want to use and the amount when inside a Dreamspace biome.
