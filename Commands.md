@@ -1,4 +1,4 @@
-Last updated for version 1.1.2 (no new commands added)
+Last updated for version 1.1.3
 # help
 Displays a message listing all commands that the bot can use. This includes commands that are added by default and commands added by plugins.
 # inv_scr
@@ -21,3 +21,5 @@ Sets the minimum rarity for an aura detection to be logged.  This is by default 
 Shuts down the bot without having to stop the script manually. This is by default only available to be used by the bot owner.
 # storage_scr
 Takes a screenshot of your aura storage.
+# get_biome
+Gets the current biome.
