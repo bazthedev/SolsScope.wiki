@@ -1,4 +1,4 @@
-Last updated for version 1.1.2
+Last updated for version 1.1.3
 # TOKEN
 This setting contains the token for your bot. If this is empty, the bot will not run. For help getting your bot TOKEN, please read [installing the bot](https://github.com/bazthedev/SolsRNGBot/wiki/Installing-the-bot)
 # __version__
@@ -49,3 +49,7 @@ Will ping you if the biome is detected.
 If you want to use items when inside a Dreamspace biome.
 # auto_use_items_in_dreamspace
 Items that you want to use and the amount when inside a Dreamspace biome.
+# auto_biome_randomizer
+Toggles the automatic use of the biome randomizer. This happens every 35 minutes
+# auto_strange_controller
+Toggles the automatic use of the strange controller. This happens every 20 minutes
