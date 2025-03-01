@@ -1,6 +1,6 @@
 # Downloading the bot code
 1. Download the [latest release](https://github.com/bazthedev/SolsRNGBot/releases/latest)
-2. Install the requirements by running `py -m pip install -r requirements.txt`
+2. Install the requirements by running `py -m pip install -r requirements.txt`. To install requirements, open the folder where the macro code is stored. Then click the search bar at the top of file explorer and copy the path. It should look something like C:\Users\YOURNAME\Downloads\SolsRNGBot. Now type "cmd" into the windows search bar and run it. Type cd and then paste your path, by right clicking on the cmd window. Now you can paste this `py -m pip install -r requirements.txt` into the window and it should install the code needed for the macro to run! You cannot skip this step as the macro depends on these scripts.
 3. Run the main.py file
 # Creating a bot user
 4. Go to the [Discord Developer Portal](https://discord.dev/), click on the applications tab and create a new application.
