@@ -1,4 +1,4 @@
-Last updated for version 1.1.1
+Last updated for version 1.1.2 (no new commands added)
 # help
 Displays a message listing all commands that the bot can use. This includes commands that are added by default and commands added by plugins.
 # inv_scr
