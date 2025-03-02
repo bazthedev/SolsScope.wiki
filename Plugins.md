@@ -1,4 +1,4 @@
-# UpdateChecker
+# [UpdateChecker](https://github.com/bazthedev/SolsRNGBot/blob/main/plugins/update_checker.py)
 ## Description
 Automatically checks for new updates of this software.
 ## Author
@@ -20,7 +20,7 @@ If enabled, says that you are running the latest version if a new one is not det
 ### check_update
 Manually check for a software update. This will tell you there is a new version or that you are already running the latest version.
 
-# Remote
+# [Remote](https://github.com/bazthedev/SolsRNGBot/blob/main/plugins/remote.py)
 ## Description
 A plugin to remotely control your device.
 ## Author
