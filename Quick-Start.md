@@ -1,3 +1,5 @@
+# Video Guide
+https://youtu.be/AKva_0biJuk
 # Quick Start
 1. Download the [latest release](https://github.com/bazthedev/SolsRNGBot/releases/latest)
 2. Install the requirements by running `py -m pip install -r requirements.txt`
