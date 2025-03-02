@@ -1,4 +1,4 @@
-Last updated for version 1.1.3
+Last updated for version 1.1.4
 # help
 Displays a message listing all commands that the bot can use. This includes commands that are added by default and commands added by plugins.
 # inv_scr
@@ -23,3 +23,5 @@ Shuts down the bot without having to stop the script manually. This is by defaul
 Takes a screenshot of your aura storage.
 # get_biome
 Gets the current biome.
+# edit_settings
+The next time the macro is run, the settings.json file will be opened for modifying.
