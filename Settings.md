@@ -50,6 +50,10 @@ If you want to use items when inside a Dreamspace biome.
 # auto_use_items_in_dreamspace
 Items that you want to use and the amount when inside a Dreamspace biome.
 # auto_biome_randomizer
-Toggles the automatic use of the biome randomizer. This happens every 35 minutes
+Toggles the automatic use of the biome randomizer. This happens every 35 minutes.
 # auto_strange_controller
-Toggles the automatic use of the strange controller. This happens every 20 minutes
+Toggles the automatic use of the strange controller. This happens every 20 minutes.
+# global_wait_time
+Changes the delay between performing actions. If you have a fast PC, then keep this value low, but if you have a slow PC, then raise it.
+# edit_settings_mode
+If this is enabled, the bot will open the settings.json file for editing when next run.
