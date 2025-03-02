@@ -6,7 +6,6 @@ Automatically checks for new updates of this software.
 ## Dependancies
 ```
 discord==1.7.3
-colorama
 requests
 ```
 ## Settings
