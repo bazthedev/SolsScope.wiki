@@ -21,8 +21,12 @@ Current working directory of the program. This is currently not used within the 
 When an aura is detected, the reset aura will be equipped to prevent it from accidentally being overwritten. If this is left blank, then the new aura will remain equipped. This setting will automatically be made blank if you are using Auto Craft mode.
 # merchant_detection
 Toggles whether or not you want to detect the spawning of merchants. This must be false if you are using Auto Craft mode.
+# send_mari
+If a Mari is detected, choose to send a message saying this.
 # ping_mari
 If a Mari is detected, you will be pinged.
+# send_jester
+If a Jester is detected, choose to send a message saying this.
 # ping_jester
 If a Jester is detected, you will be pinged.
 # auto_purchase_items
