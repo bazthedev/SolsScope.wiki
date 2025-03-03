@@ -1,4 +1,4 @@
-Last updated for version 1.1.5
+Last updated for version 1.1.6
 # TOKEN
 This setting contains the token for your bot. If this is empty, the bot will not run. For help getting your bot TOKEN, please read [installing the bot](https://github.com/bazthedev/SolsRNGBot/wiki/Installing-the-bot)
 # __version__
@@ -61,3 +61,5 @@ Toggles the automatic use of the strange controller. This happens every 20 minut
 Changes the delay between performing actions. If you have a fast PC, then keep this value low, but if you have a slow PC, then raise it.
 # edit_settings_mode
 If this is enabled, the bot will open the settings.json file for editing when next run.
+# failsafe_key
+The keys needed to be pressed to force stop the macro. This defaults to Ctrl and E, but can be change as long as it uses the key+key format.
