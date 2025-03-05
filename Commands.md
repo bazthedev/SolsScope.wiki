@@ -23,5 +23,13 @@ Shuts down the bot without having to stop the script manually. This is by defaul
 Takes a screenshot of your aura storage.
 # get_biome
 Gets the current biome.
+# get_aura
+Gets the currently equipped aura.
 # edit_settings
 The next time the macro is run, the settings.json file will be opened for modifying.
+# get_settings
+Sends the current bot settings.
+# enable {setting_key}
+Enables the specified setting.
+# disable {setting_key}
+Disables the specified setting.
